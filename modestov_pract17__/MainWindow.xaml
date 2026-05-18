@@ -10,11 +10,11 @@
         <TabControl>
 
             <TabItem Header="Задание 1">
-                <Grid>
+                <Grid >
                     <StackPanel>
-                        <TextBlock Text="Исходный текст из файла (имитация):" Margin="0,0,0,5" FontWeight="Bold"/>
-                        <TextBox x:Name="InputText1" Height="80" TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto"
-                                 Text="Слон и моська. Слон повстречал моську и СЛОН..."/>
+                        <TextBlock Text="Исходный текст:" Margin="0,0,0,5" FontWeight="Bold"/>
+                        <Button Content="Открыть текстовый файл..." Click="BtnOpenFile1_Click" Width="200" Height="30" HorizontalAlignment="Left" Margin="0,0,0,10"/>
+                        <TextBlock x:Name="TxtFilePath1" Text="Файл не выбран" Foreground="Gray" Margin="0,0,0,10"/>
 
                         <TextBlock Text="Искомое слово:" Margin="0,10,0,5" FontWeight="Bold"/>
                         <TextBox x:Name="InputText2" Width="200" HorizontalAlignment="Left" Padding="3" Text="слон"/>
@@ -28,7 +28,7 @@
             </TabItem>
 
             <TabItem Header="Задание 2">
-                <Grid>
+                <Grid >
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto"/>
                         <RowDefinition Height="*"/>
